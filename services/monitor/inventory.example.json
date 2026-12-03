@@ -1,0 +1,5 @@
+{
+  "devices": [
+    {"id": "local-host", "name": "本机", "group": "server", "platform": "local"}
+  ]
+}

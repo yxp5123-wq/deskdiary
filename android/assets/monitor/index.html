@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>桌边记</title>
+  <link rel="stylesheet" href="board.css">
+  <script defer src="board.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="time-block">
+      <strong id="clock">--:--</strong>
+      <div class="date-battery">
+        <span id="date"></span>
+        <span class="device-battery"><span id="battery-value">本机 —</span>
+          <span class="charge-icon" id="charge-icon" role="img" aria-label="未充电"><span class="charge-plug"></span></span>
+        </span>
+      </div>
+    </div>
+    <div class="weather-block">
+      <img id="weather-icon" alt="" hidden>
+      <div><span id="weather">未设置天气</span><small id="weather-range"></small></div>
+    </div>
+    <div class="header-actions">
+      <button class="dark-screen" id="backend-settings" type="button">后台设置</button>
+      <button class="dark-screen" id="dark-screen" type="button" aria-pressed="false"
+        title="配合可选的系统熄屏服务">暗光熄屏 关</button>
+      <nav class="screen-switch" aria-label="切换看板">
+        <button id="overview-entry" type="button" aria-pressed="true">
+          一览表<span class="device-count num" title="总数 / 在线数"><span id="device-count-total">—</span>/<span id="device-count-online">—</span></span>
+        </button>
+        <button id="office-entry" type="button" aria-pressed="false">
+          录音看板<canvas class="office-meter" id="switch-office-meter" aria-hidden="true"></canvas>
+        </button>
+      </nav>
+    </div>
+  </header>
+  <main id="view" aria-label="设备状态"></main>
+</body>
+</html>
